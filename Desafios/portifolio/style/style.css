@@ -7,8 +7,8 @@
 }
 
 body {
-    background: linear-gradient( 135deg, #0f172a,#1e293b, #111827);
-    color: beige;
+    background: linear-gradient(135deg, #001845, #0048D6, #000c24);
+    color: #FCFC04;
     width: 100%;
     height: 100vh;
     display: flex;
@@ -41,7 +41,7 @@ div.descricao div.circle {
     border-radius: 50%;
     overflow: hidden;
     margin-bottom: 10px;
-    border: 2px solid beige;
+    border: 2px solid #FCFC04;
 }
 
 div.descricao div.circle img {
@@ -60,28 +60,29 @@ div.opcoes {
 div.opcoes a {
     font-family: Inter, sans-serif;
     font-weight: 500;
-    font-style: Medium;
+    font-style: normal;
     font-size: 16px;
     line-height: 24px;
-    letter-spacing: 0%;
+    letter-spacing: 0;
     text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
     width: 540px;
     height: 56px;
-    background-color: #0000000D;
+    background-color: rgba(0, 72, 214, 0.15);
     backdrop-filter: blur(8px);
     border-radius: 8px;
-    color: beige;
-    border: 1px solid beige;
+    color: #FCFC04;
+    border: 1px solid #FCFC04;
     transition: all 0.3s ease-in-out;
 }
 
 div.opcoes a:hover {
-    background-color: #0000001A;
-    border: 1px solid #FBBF24;
-    color: #FBBF24;
+    background-color: rgba(0, 72, 214, 0.35);
+    border: 1px solid #FCFC04;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(252, 252, 4, 0.25);
 }
 
 div.redesSociais {
@@ -97,10 +98,12 @@ div.redesSociais img {
     filter: invert(1);
     width: 20px;
     height: 20px;
+    transition: filter 0.3s ease;
 }
 
 div.redesSociais a:hover img {
-    filter: invert(0.5) sepia(1) saturate(5) hue-rotate(320deg);
+    /* Aplica tom próximo ao #FCFC04 em ícones pretos originais */
+    filter: invert(93%) sepia(92%) saturate(2456%) hue-rotate(359deg) brightness(104%) contrast(104%);
 }
 
 /* Projetos */
@@ -108,7 +111,7 @@ div.redesSociais a:hover img {
 div.projetos {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px   ;
+    gap: 20px;
 }
 
 div.projetos .card {
@@ -117,26 +120,25 @@ div.projetos .card {
     width: 392px;
     height: 204px;
     overflow: hidden;
-    background-color: #0000000D;
+    background-color: rgba(0, 72, 214, 0.15);
     backdrop-filter: blur(8px);
     border-radius: 8px;
-    border: 1px solid beige;
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #FCFC04;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
 }
 
 div.projetos .card:hover {
-    background-color: #0000001A;
-    border: 1px solid #FBBF24;
+    background-color: rgba(0, 72, 214, 0.3);
+    border: 1px solid #FCFC04;
     transform: translateY(-8px);
-    border-color: #FBBF24;
-    box-shadow: 0 10px 25px rgba(251, 191, 36, 0.15);
+    box-shadow: 0 10px 25px rgba(252, 252, 4, 0.2);
 }
 
 div.projetos .card img {
     width: 100%;
     height: 148px;
     display: block;
-    padding: 9px; 
+    padding: 9px;
     object-fit: cover;
     border-radius: 8px 8px 0 0;
 }
@@ -147,14 +149,15 @@ div.projetos .card a {
     font-size: 16px;
     line-height: 24px;
     display: flex;
-    justify-content: left;
-    align-items: left;
+    justify-content: flex-start;
+    align-items: center;
     width: 100%;
     height: 56px;
     border-radius: 8px;
-    color: beige;
+    color: #FCFC04;
     padding: 10px;
     text-decoration: none;
+    transition: color 0.3s ease;
 }
 
 div.projetos .card a .texto {
@@ -170,6 +173,5 @@ div.projetos .card a .seta {
 }
 
 div.projetos .card a:hover {
-    color: #FBBF24;
+    color: #ffffff;
 }
-
