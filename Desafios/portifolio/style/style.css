@@ -10,20 +10,19 @@ body {
     background: linear-gradient(135deg, #001845, #0048D6, #000c24);
     color: #FCFC04;
     width: 100%;
-    height: 100vh;
+    min-height: 100vh; 
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
+    align-items: center;
 }
 
 div.container {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
     width: 100%;
-    height: 100%;
+    min-height: 100vh;
+    padding: 40px 20px; 
 }
 
 div.descricao {
@@ -31,7 +30,7 @@ div.descricao {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
     gap: 10px;
 }
 
@@ -42,6 +41,7 @@ div.descricao div.circle {
     overflow: hidden;
     margin-bottom: 10px;
     border: 2px solid #FCFC04;
+    flex-shrink: 0; 
 }
 
 div.descricao div.circle img {
@@ -85,33 +85,13 @@ div.opcoes a:hover {
     box-shadow: 0 0 15px rgba(252, 252, 4, 0.25);
 }
 
-div.redesSociais {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    margin-top: 20px;
-    padding: 24px;
-}
-
-div.redesSociais img {
-    filter: invert(1);
-    width: 20px;
-    height: 20px;
-    transition: filter 0.3s ease;
-}
-
-div.redesSociais a:hover img {
-    /* Aplica tom próximo ao #FCFC04 em ícones pretos originais */
-    filter: invert(93%) sepia(92%) saturate(2456%) hue-rotate(359deg) brightness(104%) contrast(104%);
-}
-
 /* Projetos */
 
 div.projetos {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
+    margin-bottom: 30px; 
 }
 
 div.projetos .card {
@@ -174,4 +154,36 @@ div.projetos .card a .seta {
 
 div.projetos .card a:hover {
     color: #ffffff;
+}
+
+/* Redes Sociais */
+
+div.redesSociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 24px;
+}
+
+div.redesSociais img {
+    filter: invert(1);
+    width: 24px;
+    height: 24px;
+    transition: filter 0.3s ease;
+}
+
+div.redesSociais a:hover img {
+    filter: invert(93%) sepia(92%) saturate(2456%) hue-rotate(359deg) brightness(104%) contrast(104%);
+}
+
+@media (max-width: 850px) {
+    div.projetos {
+        grid-template-columns: 1fr;
+    }
+
+    div.projetos .card {
+        width: 100%;
+        max-width: 392px;
+    }
 }
